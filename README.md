@@ -1,58 +1,63 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7b2ff7,100:00f0ff&height=180&section=header&text=Eber%20Ignacio&fontColor=f5f0ff&fontSize=56&fontAlignY=38&desc=full%20stack%20%C2%B7%20backend%20%C2%B7%20Oaxaca&descAlignY=60&descSize=18" alt="Eber Ignacio, full stack, backend, Oaxaca" />
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Hanken+Grotesk&weight=500&size=26&duration=3200&pause=900&color=2C4A3A&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Eber+Ignacio;Desarrollador+full+stack%2C+m%C3%A1s+fuerte+en+backend;Encuentro+soluciones+cuando+algo+falla" alt="Hola, soy Eber Ignacio" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+Desarrollador+full+stack%2C+m%C3%A1s+fuerte+en+backend;%3E+Encuentro+soluciones+cuando+algo+falla;%3E+Construyendo+kairo+con+NestJS" alt="Desarrollador full stack, más fuerte en backend" />
 
 <p>
-  <a href="mailto:aldairignaciodev@gmail.com"><img src="https://img.shields.io/badge/Correo-aldairignaciodev%40gmail.com-2c4a3a?style=flat-square&logo=gmail&logoColor=f4ecdc" alt="Correo" /></a>
-  <a href="https://www.linkedin.com/in/eber-aldair-ignacio-aguilar-778141350/"><img src="https://img.shields.io/badge/LinkedIn-Eber_Ignacio-2c4a3a?style=flat-square&logo=linkedin&logoColor=f4ecdc" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Oaxaca_o_remoto-busco_empleo-eeac34?style=flat-square" alt="Busco empleo en Oaxaca o remoto" />
+  <a href="mailto:aldairignaciodev@gmail.com"><img src="https://img.shields.io/badge/Correo-aldairignaciodev%40gmail.com-7b2ff7?style=for-the-badge&logo=gmail&logoColor=00f0ff&labelColor=0d0221" alt="Correo" /></a>
+  <a href="https://www.linkedin.com/in/eber-aldair-ignacio-aguilar-778141350/"><img src="https://img.shields.io/badge/LinkedIn-Eber_Ignacio-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=00f0ff&labelColor=0d0221" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Busco_empleo-Oaxaca_o_remoto-ff2a6d?style=for-the-badge&labelColor=0d0221" alt="Busco empleo en Oaxaca o remoto" />
 </p>
 
 </div>
 
-### Sobre mí
+### `> sobre_mi`
 
 Soy de Oaxaca y estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Oaxaca. Acabo de terminar el noveno semestre y ya llevé tres proyectos a producción.
 
 Lo que más disfruto es encontrar de dónde viene un problema, sobre todo en código que no escribí. Fuera de la programación me gusta hacer ejercicio, los juegos de estrategia y leer.
 
-- **Ahora mismo** construyo kairo, una API de punto de venta para varios negocios con NestJS y PostgreSQL
-- **Antes** hice desde cero el backend de dos sistemas para la Secretaría de Movilidad de Oaxaca
-- **Busco** empleo como desarrollador, en Oaxaca o remoto
+```yaml
+ahora:   construyendo kairo, una API de punto de venta para varios negocios
+antes:   backend desde cero de dos sistemas para la Secretaría de Movilidad de Oaxaca
+busco:   empleo como desarrollador, en Oaxaca o remoto
+```
 
-### Con qué trabajo
+### `> stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,postgres,laravel,vue,ts,js,docker,aws,mysql,python,django,tailwind,git&perline=7" alt="NestJS, PostgreSQL, Laravel, Vue, TypeScript, JavaScript, Docker, AWS, MySQL, Python, Django, Tailwind y Git" />
+  <img src="https://skillicons.dev/icons?i=nestjs,postgres,laravel,vue,ts,js,docker,aws,mysql,python,django,tailwind,git,linux&perline=7&theme=dark" alt="NestJS, PostgreSQL, Laravel, Vue, TypeScript, JavaScript, Docker, AWS, MySQL, Python, Django, Tailwind, Git y Linux" />
 </p>
 
-### Proyectos destacados
+### `> proyectos`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/EberAldi/hotel-microservicios">Hotel en microservicios</a></h4>
-      <p>Reservas de hotel en cinco microservicios con Django y DRF: autenticación, catálogo, reservas, pagos y reseñas. Una sola base PostgreSQL, con un schema y un rol por servicio para que ninguno escriba en las tablas de otro.</p>
+      <h4>kairo</h4>
+      <p>API de punto de venta para varios negocios en una misma aplicación. Ya tiene sesiones, roles y negocios. Faltan productos, ventas y pagos.</p>
       <p>
-        <img src="https://img.shields.io/badge/Django-2c4a3a?style=flat-square&logo=django&logoColor=f4ecdc" alt="Django" />
-        <img src="https://img.shields.io/badge/PostgreSQL-2c4a3a?style=flat-square&logo=postgresql&logoColor=f4ecdc" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Docker_Compose-2c4a3a?style=flat-square&logo=docker&logoColor=f4ecdc" alt="Docker Compose" />
+        <img src="https://img.shields.io/badge/NestJS-0d0221?style=flat-square&logo=nestjs&logoColor=ff2a6d" alt="NestJS" />
+        <img src="https://img.shields.io/badge/TypeORM-0d0221?style=flat-square&logo=typeorm&logoColor=ff2a6d" alt="TypeORM" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0d0221?style=flat-square&logo=postgresql&logoColor=00f0ff" alt="PostgreSQL" />
       </p>
+      <p><img src="https://img.shields.io/badge/en_desarrollo-repo_privado_por_ahora-7b2ff7?style=flat-square&labelColor=0d0221" alt="En desarrollo, repositorio privado por ahora" /></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/EberAldi/Renta-Consolas">Renta de consolas</a></h4>
       <p>Sitio web para rentar consolas, con catálogo de juegos, inicio de sesión y perfil. Hecho con Vue 3 y Tailwind, y desplegado en Vercel.</p>
       <p>
-        <img src="https://img.shields.io/badge/Vue_3-2c4a3a?style=flat-square&logo=vuedotjs&logoColor=f4ecdc" alt="Vue 3" />
-        <img src="https://img.shields.io/badge/Tailwind-2c4a3a?style=flat-square&logo=tailwindcss&logoColor=f4ecdc" alt="Tailwind" />
-        <a href="https://proyecto-web-two-flax.vercel.app"><img src="https://img.shields.io/badge/Ver_en_vivo-eeac34?style=flat-square&logo=vercel&logoColor=141a15" alt="Ver en vivo" /></a>
+        <img src="https://img.shields.io/badge/Vue_3-0d0221?style=flat-square&logo=vuedotjs&logoColor=00f0ff" alt="Vue 3" />
+        <img src="https://img.shields.io/badge/Tailwind-0d0221?style=flat-square&logo=tailwindcss&logoColor=00f0ff" alt="Tailwind" />
       </p>
+      <p><a href="https://proyecto-web-two-flax.vercel.app"><img src="https://img.shields.io/badge/Ver_en_vivo-00f0ff?style=flat-square&logo=vercel&logoColor=0d0221" alt="Ver en vivo" /></a></p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Experiencia</strong></summary>
+<summary><strong><code>> experiencia</code></strong></summary>
 <br />
 
 | Dónde | Qué hice | Cuándo |
@@ -63,13 +68,4 @@ Lo que más disfruto es encontrar de dónde viene un problema, sobre todo en có
 
 </details>
 
-### Mi actividad
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EberAldi&show_icons=true&hide_border=true&hide_title=false&title_color=eeac34&text_color=f4ecdc&icon_color=eeac34&bg_color=2c4a3a&locale=es" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EberAldi&layout=compact&hide_border=true&title_color=eeac34&text_color=f4ecdc&bg_color=2c4a3a&locale=es" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EberAldi&hide_border=true&background=2C4A3A&ring=EEAC34&fire=DD6A3F&currStreakLabel=EEAC34&sideLabels=F4ECDC&currStreakNum=F4ECDC&sideNums=F4ECDC&dates=C9D3C2&stroke=39604B&locale=es" alt="Racha de contribuciones" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7b2ff7,100:0d0221&height=110&section=footer" alt="" />
