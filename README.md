@@ -35,14 +35,14 @@ busco:   empleo como desarrollador, en Oaxaca o remoto
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>kairo</h4>
+      <h4><a href="https://github.com/EberAldi/kairo">kairo</a></h4>
       <p>API de punto de venta para varios negocios en una misma aplicación. Ya tiene sesiones, roles y negocios. Faltan productos, ventas y pagos.</p>
       <p>
         <img src="https://img.shields.io/badge/NestJS-0d0221?style=flat-square&logo=nestjs&logoColor=ff2a6d" alt="NestJS" />
         <img src="https://img.shields.io/badge/TypeORM-0d0221?style=flat-square&logo=typeorm&logoColor=ff2a6d" alt="TypeORM" />
         <img src="https://img.shields.io/badge/PostgreSQL-0d0221?style=flat-square&logo=postgresql&logoColor=00f0ff" alt="PostgreSQL" />
       </p>
-      <p><img src="https://img.shields.io/badge/en_desarrollo-repo_privado_por_ahora-7b2ff7?style=flat-square&labelColor=0d0221" alt="En desarrollo, repositorio privado por ahora" /></p>
+      <p><a href="https://github.com/EberAldi/kairo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7b2ff7?style=flat-square&logo=github&logoColor=00f0ff" alt="Ver código" /></a> <img src="https://img.shields.io/badge/estado-en_desarrollo-ff2a6d?style=flat-square&labelColor=0d0221" alt="En desarrollo" /></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/EberAldi/Renta-Consolas">Renta de consolas</a></h4>
